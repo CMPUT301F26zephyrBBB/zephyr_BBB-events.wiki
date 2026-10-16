@@ -2,8 +2,6 @@
 # Project Part 2 - Product Backlog
 
 
----
-
 ## Overview
 
 This page contains the Product Backlog for the Campsite Reservation System.
