@@ -13,7 +13,7 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 ## 1. Entrant CRC Cards
 
-**Assigned Members:** Michael and Mokesh
+**Assigned Members:** Michael and Moksh
 
 ### Class: [Class Name]
 
