@@ -19,11 +19,11 @@ The application supports three main roles:
 | Name | GitHub Username |
 |---|---|
 | Member 1 | m-gii |
-| Member 2 | |
-| Member 3 | |
-| Member 4 | |
-| Member 5 | |
-| Member 6 | |
+| Member 2 |aidanlynch5|
+| Member 3 |Faizaanruda|
+| Member 4 |Moksh0804|
+| Member 5 |RealST3W |
+| Member 6 | Vortexblaster|
 
 ---
 
