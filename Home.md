@@ -39,9 +39,10 @@ Meeting records, discussions, decisions, and assigned tasks.
 
 ### Part 2 - Preparation
 
-- [Product Backlog](Part-2-Product-Backlog)
-- [UI Mockups and Storyboards](Part-2-UI-Mockups-and-Storyboards)
-- [CRC Cards](Part-2-CRC-Cards)
+- [Product Backlog](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%902%E2%80%90Product%E2%80%90Backlog)
+- [UI Mockups and Storyboards](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%902%E2%80%90UI%E2%80%90Mockups%E2%80%90and%E2%80%90Storyboards)
+- [CRC Cards](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%902%E2%80%90CRC%E2%80%90Cards)
+
 
 ---
 
