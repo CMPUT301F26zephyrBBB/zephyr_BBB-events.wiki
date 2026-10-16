@@ -2,9 +2,6 @@
 
 # Project Part 2 - CRC Cards
 
-[Back to Home](Home)
-
----
 
 ## Overview
 
