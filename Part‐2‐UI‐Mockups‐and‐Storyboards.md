@@ -10,7 +10,7 @@ This page contains the UI mockups and storyboard sequences for the Campsite Rese
 
 ## 1. Entrant UI & Storyboards
 
-**Assigned Members:** Michael and Mokesh
+**Assigned Members:** Michael and Moksh
 
 ### UI Mockups
 
