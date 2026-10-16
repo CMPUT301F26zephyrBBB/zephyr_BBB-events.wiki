@@ -31,7 +31,7 @@ The application supports three main roles:
 
 Meeting records, discussions, decisions, and assigned tasks.
 
-[View Meeting Minutes](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Meeting-Minutes)
+[View Meeting Minutes](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Meeting%E2%80%90Minutes)
 
 ---
 
