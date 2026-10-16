@@ -37,4 +37,3 @@ The team agreed on the following task assignments:
 
 ---
 
-[Back to Home](Home)
