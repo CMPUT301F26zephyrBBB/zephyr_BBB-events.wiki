@@ -29,13 +29,44 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 **Assigned Members:** Manroj and Faizan
 
-### Class: [Class Name]
+
+
+### Class: CampsiteOwner
+
+**User Stories:** US 02.01.01, US 02.03.01
 
 | Responsibilities | Collaborators |
 |---|---|
-| 1. | 1. |
-| 2. | 2. |
-| 3. | 3. |
+| Register campsites | Campsite |
+| Maintain owned campsites | |
+| Retrieve list of owned campsites | |
+
+---
+
+### Class: Campsite
+
+**User Stories:** US 02.01.02, US 02.01.03, US 02.01.04
+
+| Responsibilities | Collaborators |
+|---|---|
+| Store campsite information | CampsiteOwner |
+| Update campsite details | |
+| Provide campsite details | |
+| Maintain campsite location and amenities | |
+
+---
+
+### Class: QRCodeGenerator
+
+**User Story:** US 02.02.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Generate unique campsite QR code | Campsite |
+| Encode campsite link | |
+
+---
+
 
 ---
 
