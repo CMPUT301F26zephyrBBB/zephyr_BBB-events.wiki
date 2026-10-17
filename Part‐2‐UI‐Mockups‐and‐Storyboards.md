@@ -26,11 +26,18 @@ This page contains the UI mockups and storyboard sequences for the Campsite Rese
 
 ### UI Mockups
 
+<img width="1200" alt="Campsite Owner UI Mockups" src="https://github.com/user-attachments/assets/248b4d55-c543-443e-9782-4b1cd803e3e4" />
+
 ### Storyboard Sequences
+
+
+<img width="1200" alt="Campsite Owner Storyboards" src="https://github.com/user-attachments/assets/4509d9ea-b4f6-4e11-8723-c0f2c8c10795" />
 
 ---
 
 ## 3. Administrator UI & Storyboards
+
+
 
 **Assigned Members:** Seth and Aidan
 
@@ -39,5 +46,5 @@ This page contains the UI mockups and storyboard sequences for the Campsite Rese
 
 ### Storyboard Sequences
 
-
 ---
+
