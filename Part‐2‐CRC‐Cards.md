@@ -27,7 +27,7 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 ## 2. Campsite Owner CRC Cards
 
-**Assigned Members:** Manroj and Faizan
+**Assigned Members:** Manroj and Faizaan
 
 
 
@@ -38,8 +38,8 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | Register campsites | Campsite |
-| Maintain owned campsites | |
-| Retrieve list of owned campsites | |
+| Maintain owned campsites | Campsite |
+| Retrieve list of owned campsites | Campsite |
 
 ---
 
@@ -50,9 +50,9 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | Store campsite information | CampsiteOwner |
-| Update campsite details | |
-| Provide campsite details | |
-| Maintain campsite location and amenities | |
+| Update campsite details | CampsiteOwner |
+| Provide campsite details | CampsiteOwner |
+| Maintain campsite location and amenities | CampsiteOwner |
 
 ---
 
@@ -63,12 +63,79 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | Generate unique campsite QR code | Campsite |
-| Encode campsite link | |
+| Encode campsite link | Campsite |
+
+---
+
+### Class: Lottery
+
+**User Stories:** US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.06, US 02.04.07, US 02.05.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Maintain campsites included in the lottery | Campsite |
+| Maintain lottery registration period | CampsiteOwner |
+| Maintain booking period | CampsiteOwner |
+| Maintain number of lottery winners | CampsiteOwner |
+| Maintain optional waiting-list capacity | WaitingList |
+| Update lottery listing information | CampsiteOwner |
+| Draw winners after the registration period ends | WaitingList, Reservation |
+| Track lottery status | CampsiteOwner |
+
+---
+
+### Class: WaitingList
+
+**User Stories:** US 02.04.07, US 02.09.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Maintain entrants interested in a campsite lottery | Entrant, Lottery |
+| Add and remove entrants from the waiting list | Entrant |
+| Enforce waiting list capacity when specified | Lottery |
+| Provide the campsite owner with the list of waiting entrants | CampsiteOwner |
+
+---
+
+### Class: Reservation
+
+**User Stories:** US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03, US 02.08.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Maintain campsite reservation information | Campsite, Entrant |
+| Maintain reservation status | CampsiteOwner |
+| Track booked campsite dates | Campsite |
+| Provide active, past, and cancelled reservations | CampsiteOwner |
+| Reject a reservation when required | CampsiteOwner, Entrant |
+
+---
+
+### Class: Notification
+
+**User Stories:** US 02.10.01, US 02.10.02, US 02.11.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Create and send notifications to entrants | CampsiteOwner, Entrant |
+| Maintain a history of sent notifications | CampsiteOwner |
+| Track whether required information has been read or confirmed | Entrant |
+
+---
+
+### Class: Message
+
+**User Story:** US 02.12.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Store a message between a campsite owner and an entrant | CampsiteOwner, Entrant |
+| Send a message related to a campsite reservation | Reservation |
+| Maintain message content and status | CampsiteOwner, Entrant |
 
 ---
 
 
----
 
 ## 3. Administrator CRC Cards
 
