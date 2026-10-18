@@ -90,8 +90,8 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 | Responsibilities | Collaborators |
 |---|---|
-| Maintain entrants interested in a campsite lottery | Entrant, Lottery |
-| Add and remove entrants from the waiting list | Entrant |
+| Maintain entrants interested in a campsite lottery | Lottery |
+| Add and remove entrants from the waiting list | |
 | Enforce waiting list capacity when specified | Lottery |
 | Provide the campsite owner with the list of waiting entrants | CampsiteOwner |
 
@@ -103,11 +103,11 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 | Responsibilities | Collaborators |
 |---|---|
-| Maintain campsite reservation information | Campsite, Entrant |
+| Maintain campsite reservation information | Campsite |
 | Maintain reservation status | CampsiteOwner |
 | Track booked campsite dates | Campsite |
 | Provide active, past, and cancelled reservations | CampsiteOwner |
-| Reject a reservation when required | CampsiteOwner, Entrant |
+| Reject a reservation when required | CampsiteOwner |
 
 ---
 
@@ -117,9 +117,9 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 | Responsibilities | Collaborators |
 |---|---|
-| Create and send notifications to entrants | CampsiteOwner, Entrant |
+| Create and send notifications to entrants | CampsiteOwner |
 | Maintain a history of sent notifications | CampsiteOwner |
-| Track whether required information has been read or confirmed | Entrant |
+| Track whether required information has been read or confirmed |  |
 
 ---
 
@@ -129,9 +129,9 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 | Responsibilities | Collaborators |
 |---|---|
-| Store a message between a campsite owner and an entrant | CampsiteOwner, Entrant |
+| Store a message between a campsite owner and an entrant | CampsiteOwner |
 | Send a message related to a campsite reservation | Reservation |
-| Maintain message content and status | CampsiteOwner, Entrant |
+| Maintain message content and status | CampsiteOwner |
 
 ---
 
