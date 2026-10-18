@@ -141,13 +141,27 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 **Assigned Members:** Seth and Aidan
 
-### Class: [Class Name]
+### Class: Administrator
+
+**User Story:** US 03.01.01, US 03.02.01, US 03.03.01, US 03.04.01, US 03.05.01
 
 | Responsibilities | Collaborators |
 |---|---|
-| 1. | 1. |
-| 2. | 2. |
-| 3. | 3. |
+| Browse Campsites, Profiles, and Images | Campsites |
+| Remove campsites, profiles, and images | CampsiteOwner |
+| Review logs of notifications and messages | Image |
+| Can also register campsites and join lotteries | User |
+
+---
+
+### Class: Image
+
+**User Story:** US 03.03.01,
+
+| Responsibilities | Collaborators |
+|---|---|
+| A class that holds image information | Administrator |
+|  |  |
 
 ---
 
