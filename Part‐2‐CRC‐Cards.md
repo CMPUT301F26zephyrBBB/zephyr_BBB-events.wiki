@@ -161,7 +161,6 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | A class that holds image information | Administrator |
-|  |  |
 
 ---
 
