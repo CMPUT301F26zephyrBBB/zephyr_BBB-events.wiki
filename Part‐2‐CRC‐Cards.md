@@ -38,8 +38,8 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | Register campsites | Campsite |
-| Maintain owned campsites | Campsite |
-| Retrieve list of owned campsites | Campsite |
+| Maintain owned campsites | |
+| Retrieve list of owned campsites | |
 
 ---
 
@@ -50,9 +50,9 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | Store campsite information | CampsiteOwner |
-| Update campsite details | CampsiteOwner |
-| Provide campsite details | CampsiteOwner |
-| Maintain campsite location and amenities | CampsiteOwner |
+| Update campsite details | |
+| Provide campsite details | |
+| Maintain campsite location and amenities | |
 
 ---
 
@@ -63,7 +63,7 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | Generate unique campsite QR code | Campsite |
-| Encode campsite link | Campsite |
+| Encode campsite link | |
 
 ---
 
@@ -75,12 +75,12 @@ Each card identifies a class, its responsibilities, and the other classes it col
 |---|---|
 | Maintain campsites included in the lottery | Campsite |
 | Maintain lottery registration period | CampsiteOwner |
-| Maintain booking period | CampsiteOwner |
-| Maintain number of lottery winners | CampsiteOwner |
-| Maintain optional waiting-list capacity | WaitingList |
-| Update lottery listing information | CampsiteOwner |
-| Draw winners after the registration period ends | WaitingList, Reservation |
-| Track lottery status | CampsiteOwner |
+| Maintain booking period | WaitingList|
+| Maintain number of lottery winners | Reservation |
+| Maintain optional waiting-list capacity | |
+| Update lottery listing information | |
+| Draw winners after the registration period ends | |
+| Track lottery status | |
 
 ---
 
@@ -91,9 +91,9 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | Maintain entrants interested in a campsite lottery | Lottery |
-| Add and remove entrants from the waiting list | |
-| Enforce waiting list capacity when specified | Lottery |
-| Provide the campsite owner with the list of waiting entrants | CampsiteOwner |
+| Add and remove entrants from the waiting list | CampsiteOwner |
+| Enforce waiting list capacity when specified | |
+| Provide the campsite owner with the list of waiting entrants | |
 
 ---
 
@@ -105,9 +105,9 @@ Each card identifies a class, its responsibilities, and the other classes it col
 |---|---|
 | Maintain campsite reservation information | Campsite |
 | Maintain reservation status | CampsiteOwner |
-| Track booked campsite dates | Campsite |
-| Provide active, past, and cancelled reservations | CampsiteOwner |
-| Reject a reservation when required | CampsiteOwner |
+| Track booked campsite dates | |
+| Provide active, past, and cancelled reservations | |
+| Reject a reservation when required | |
 
 ---
 
@@ -118,8 +118,8 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Responsibilities | Collaborators |
 |---|---|
 | Create and send notifications to entrants | CampsiteOwner |
-| Maintain a history of sent notifications | CampsiteOwner |
-| Track whether required information has been read or confirmed |  |
+| Maintain a history of sent notifications | |
+| Track whether required information has been read or confirmed | |
 
 ---
 
@@ -131,7 +131,7 @@ Each card identifies a class, its responsibilities, and the other classes it col
 |---|---|
 | Store a message between a campsite owner and an entrant | CampsiteOwner |
 | Send a message related to a campsite reservation | Reservation |
-| Maintain message content and status | CampsiteOwner |
+| Maintain message content and status | |
 
 ---
 
