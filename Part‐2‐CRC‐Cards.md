@@ -16,15 +16,17 @@ Each card identifies a class, its responsibilities, and the other classes it col
 **Assigned Members:** Michael and Moksh
 
 ### Class: Entrant
-**User Stories:** US 01.01.06, US 01.02.01, US 01.02.02, US 01.03.01, US 01.03.02, US 01.06.01, US 01.06.02, US 01.07.01
+**User Stories:** US 01.01.06, US 01.02.01, US 01.02.02, US 01.03.01, US 01.03.02, US 01.04.02, US 01.04.03, US 01.05.01, US 01.06.01, US 01.06.02, US 01.07.01
 
 | Responsibilities | Collaborators |
 |---|---|
 | Store entrant profile information | Lottery |
 | Join and leave campsite lotteries | WaitingList |
 | Join and leave waiting lists | Reservation |
-| Keep track of active and past reservations | Notification |
-| Receive notifications about lottery results | |
+| Receive notifications about lottery results | Notification |
+| Choose campsite and dates or decline after winning | Campsite |
+| Receive reservation confirmation | |
+| Keep track of active and past reservations | |
 | Cancel a reservation | |
 
 ### Class: Homepage
