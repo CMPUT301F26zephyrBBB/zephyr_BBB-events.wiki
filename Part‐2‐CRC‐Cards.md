@@ -15,14 +15,99 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 **Assigned Members:** Michael and Moksh
 
-### Class: [Class Name]
+### Class: Entrant
+**User Stories:** US 01.01.06, US 01.02.01, US 01.02.02, US 01.03.01, US 01.03.02, US 01.06.01, US 01.06.02, US 01.07.01
 
 | Responsibilities | Collaborators |
 |---|---|
-| 1. | 1. |
-| 2. | 2. |
-| 3. | 3. |
+| Store entrant profile information | Lottery |
+| Join and leave campsite lotteries | WaitingList |
+| Join and leave waiting lists | Reservation |
+| Keep track of active and past reservations | Notification |
+| Receive notifications about lottery results | |
+| Cancel a reservation | |
 
+### Class: Homepage
+**User Stories:** US 01.03.01, US 01.03.02, US 01.05.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display the entrant's active reservations | SearchBar |
+| Provide access to search and filter | FilterMenu |
+| Navigate to the entrant's lotteries | LotteryList |
+| Navigate to the entrant's waiting lists | MyWaitingLists |
+| Navigate to the entrant's reservations | ReservationList |
+| Display lottery result and reservation confirmation notifications | Notification |
+| | Reservation |
+
+### Class: SearchBar
+**User Stories:** US 01.01.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Accept a search query from the entrant | CampsiteList |
+| Search campsites by the query | Campsite |
+| Send search results to the campsite list | FilterMenu |
+
+### Class: FilterMenu
+**User Stories:** US 01.01.02
+
+| Responsibilities | Collaborators |
+|---|---|
+| Open filter options when the filter button is pressed | CampsiteList |
+| Filter campsites by location | Campsite |
+| Filter campsites by date | Lottery |
+| Filter campsites by number of guests | |
+
+### Class: CampsiteList
+**User Stories:** US 01.01.03, US 01.01.04
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display a scrollable list of campsites matching the search and filters | Campsite |
+| Show only campsites with an active lottery or waiting list | Lottery |
+| Display a summary of each campsite (name, location, maximum occupancy, rating) | WaitingList |
+| Open campsite details when a campsite is selected | CampsiteDetails |
+
+### Class: CampsiteDetails
+**User Stories:** US 01.01.05, US 01.01.06, US 01.02.01, US 01.02.02
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display full details of the selected campsite | Campsite |
+| Let the entrant join an active lottery, with confirmation | Lottery |
+| Let the entrant join the waiting list when no lottery is active | WaitingList |
+| Let the entrant leave the waiting list | Entrant |
+
+### Class: LotteryList
+**User Stories:** US 01.04.01, US 01.04.02, US 01.04.03
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display lotteries the entrant has entered | Lottery |
+| Display lotteries the entrant has won | Campsite |
+| Show available dates to reserve after winning | Reservation |
+| Let the entrant choose a campsite and dates in a multiple campsite lottery | Entrant |
+| Let the entrant decline a reservation | |
+
+### Class: MyWaitingLists
+**User Stories:** US 01.02.02
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display all waiting lists the entrant is in | WaitingList |
+| Let the entrant leave a waiting list | Entrant |
+
+### Class: ReservationList
+**User Stories:** US 01.05.02, US 01.06.01, US 01.06.02, US 01.07.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Display the entrant's active reservations | Reservation |
+| Display the entrant's past reservations | Entrant |
+| Show details of a selected reservation | Notification |
+| Let the entrant cancel a reservation | |
+| Export reservation details as a CSV | |
 ---
 
 ## 2. Campsite Owner CRC Cards
