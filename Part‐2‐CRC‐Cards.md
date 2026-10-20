@@ -282,14 +282,18 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 ### Class: Administrator
 
-**User Story:** US 03.01.01, US 03.02.01, US 03.03.01, US 03.04.01, US 03.05.01
+**User Story:** US 03.01.01, US 03.02.01, US 03.03.01, US 03.04.01, US 03.05.01, US 03.06.01, US 03.07.01, US 03.08.01, US 03.11.01, US 03.12.01
 
 | Responsibilities | Collaborators |
 |---|---|
 | Browse Campsites, Profiles, and Images | Campsites |
 | Remove campsites, profiles, and images | CampsiteOwner |
-| Review logs of notifications and messages | Image |
+| Review logs of images | Image |
 | Can also register campsites and join lotteries | User |
+| Remove campsite owners that violate app policy | CampsiteOwner |
+| Review logs of all notifications | Notification |
+| Review logs of all messages from campsite owners to entrants | Message |
+| Can also act as a campsite owner and/or entrant with the admin profile | User |
 
 ---
 
