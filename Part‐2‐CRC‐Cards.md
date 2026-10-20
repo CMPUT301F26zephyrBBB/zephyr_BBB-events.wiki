@@ -286,14 +286,28 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 | Responsibilities | Collaborators |
 |---|---|
-| Browse Campsites, Profiles, and Images | Campsites |
-| Remove campsites, profiles, and images | CampsiteOwner |
-| Review logs of images | Image |
-| Can also register campsites and join lotteries | User |
+| Remove registered campsites | Campsite |
+| Remove profiles | User |
+| Remove images | Image |
+| Browse campsites | Campsite |
+| Browse profiles | User |
+| Browse uploaded images so they can be removed if necessary | Image |
 | Remove campsite owners that violate app policy | CampsiteOwner |
 | Review logs of all notifications | Notification |
 | Review logs of all messages from campsite owners to entrants | Message |
 | Can also act as a campsite owner and/or entrant with the admin profile | User |
+
+---
+
+### Class: Campsite
+
+**User Story:** US 03.01.01, US 03.04.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Holds campsite information (name, location, details, image, owner) | Image |
+| Can be listed for the admin to browse | Administrator |
+| Can be removed by the admin, along with its lotteries and reservations | CampsiteOwner |
 
 ---
 
@@ -303,54 +317,54 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 | Responsibilities | Collaborators |
 |---|---|
-| A class that holds image information | Administrator |
+| Holds image information (ID, URL, uploader, what it belongs to) | Administrator |
 | Can be listed for the admin to browse | User |
 | Can be removed by the admin | Campsite |
 
 ---
 
 ### Class: User
- 
-**User Story:** US 03.07.01, US 03.11.01
- 
+
+**User Story:** US 03.02.01, US 03.05.01, US 03.07.01, US 03.11.01
+
 | Responsibilities | Collaborators |
 |---|---|
 | Holds profile information | Image |
-| Knows which roles it has | Administrator |
-| Knows which role it is currently acting as and can switch role | CampsiteOwner |
-| Can be removed by the admin | |
- 
+| Can be listed for the admin to browse | Administrator |
+| Can be removed by the admin | CampsiteOwner |
+| Knows which roles it has (entrant, campsite owner, admin) | |
+| Knows which role it is currently acting as and can switch role | |
+
 ---
 
 ### Class: CampsiteOwner
- 
+
 **User Story:** US 03.07.01
- 
+
 | Responsibilities | Collaborators |
 |---|---|
 | Holds the campsites that the owner registered | Campsite |
 | Can be removed by the admin for violating app policy | Administrator |
 | Removing the owner also removes their campsites and images | Image |
- 
+
 ---
 
 ### Class: Notification
- 
+
 **User Story:** US 03.08.01
- 
+
 | Responsibilities | Collaborators |
 |---|---|
 | Holds notification information | Administrator |
 | Knows who sent it and which campsite it relates to | CampsiteOwner |
 | Can be listed, searched and filtered for the admin log | Campsite |
- 
+
 ---
 
-
 ### Class: Message
- 
+
 **User Story:** US 03.12.01
- 
+
 | Responsibilities | Collaborators |
 |---|---|
 | Holds message information | Administrator |
