@@ -18,12 +18,12 @@ The application supports three main roles:
 
 | Name | GitHub Username |
 |---|---|
-| Member 1 | m-gii |
-| Member 2 |aidanlynch5|
-| Member 3 |Faizaanruda|
-| Member 4 |Moksh0804|
-| Member 5 |RealST3W |
-| Member 6 | Vortexblaster|
+| Manroj Gill | m-gii |
+| Aidan Lynch |aidanlynch5|
+| Faizaan Ruda |Faizaanruda|
+| Moksh Parekh |Moksh0804|
+| Seth Lindstrom |RealST3W |
+| Michael Pacak | Vortexblaster|
 
 ---
 
@@ -51,7 +51,7 @@ Meeting records, discussions, decisions, and assigned tasks.
 | Milestone | Status |
 |---|---|
 | Part 1 - Team Setup | Completed |
-| Part 2 - Preparation | In Progress |
+| Part 2 - Preparation | Completed |
 | Part 3 | Not Started |
 | Part 4 | Not Started |
 
