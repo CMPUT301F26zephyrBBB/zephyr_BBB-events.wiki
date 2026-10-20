@@ -295,11 +295,13 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 ### Class: Image
 
-**User Story:** US 03.03.01,
+**User Story:** US 03.03.01, US 03.06.01
 
 | Responsibilities | Collaborators |
 |---|---|
 | A class that holds image information | Administrator |
+| Can be listed for the admin to browse | User |
+| Can be removed by the admin | Campsite |
 
 ---
 
