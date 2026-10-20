@@ -14,11 +14,11 @@ This page contains the UI mockups and storyboard sequences for the Campsite Rese
 
 ### UI Mockups
 
-<img width="5000" height="1000" alt="Entrant Screens" src="https://github.com/user-attachments/assets/bff47440-1d64-4101-a120-5a8c5465d41e" />
+<img width="5000" height="1500" alt="Entrant Screens" src="https://github.com/user-attachments/assets/bff47440-1d64-4101-a120-5a8c5465d41e" />
 
 ### Storyboard Sequences
 
-<img width="2200" height="12180" alt="Entrant Storyboard" src="https://github.com/user-attachments/assets/651315e2-c8d1-4887-9f9d-53ddf18fe23b" />
+<img width="5000" height="7500" alt="Entrant Storyboard" src="https://github.com/user-attachments/assets/651315e2-c8d1-4887-9f9d-53ddf18fe23b" />
 
 ---
 
