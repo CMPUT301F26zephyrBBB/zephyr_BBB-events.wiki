@@ -30,7 +30,7 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Cancel a reservation | |
 
 ### Class: Homepage
-**User Stories:** US 01.03.01, US 01.03.02, US 01.05.01
+**User Stories:** US 01.03.01, US 01.03.02, US 01.05.01, US 01.11.01
 
 | Responsibilities | Collaborators |
 |---|---|
@@ -41,6 +41,7 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Navigate to the entrant's reservations | ReservationList |
 | Display lottery result and reservation confirmation notifications | Notification |
 | | Reservation |
+| Provide access to app policies and guidelines | |
 
 ### Class: SearchBar
 **User Stories:** US 01.01.01
@@ -101,7 +102,7 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Let the entrant leave a waiting list | Entrant |
 
 ### Class: ReservationList
-**User Stories:** US 01.05.02, US 01.06.01, US 01.06.02, US 01.07.01
+**User Stories:** US 01.05.02, US 01.06.01, US 01.06.02, US 01.07.01, US 01.07.02
 
 | Responsibilities | Collaborators |
 |---|---|
@@ -110,7 +111,58 @@ Each card identifies a class, its responsibilities, and the other classes it col
 | Show details of a selected reservation | Notification |
 | Let the entrant cancel a reservation | |
 | Export reservation details as a CSV | |
+| Provide cancellation confirmation by notification or downloadable CSV | |
+
+
+### Class: Profile
+
+**User Stories:** US 01.07.03, US 01.08.01, US 01.10.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Store entrant personal information | Entrant |
+| Update name, email, and phone number | |
+| Delete entrant profile | |
+| Manage notification preferences | Notification |
+
 ---
+
+### Class: DeviceIdentification
+
+**User Story:** US 01.09.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Identify entrants using their device | Entrant |
+| Maintain a unique device identifier | |
+| Allow access without username and password | |
+
+---
+
+### Class: QRCodeScanner
+
+**User Story:** US 01.12.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Scan campsite QR codes | Campsite |
+| Retrieve campsite information from scanned QR codes | CampsiteDetails |
+| Open the corresponding campsite details | |
+
+---
+
+### Class: Rating
+
+**User Story:** US 01.13.01
+
+| Responsibilities | Collaborators |
+|---|---|
+| Store campsite ratings submitted by entrants | Campsite |
+| Associate ratings with an entrant and campsite | Entrant |
+| Provide campsite rating information | |
+
+---
+
 
 ## 2. Campsite Owner CRC Cards
 
