@@ -309,4 +309,52 @@ Each card identifies a class, its responsibilities, and the other classes it col
 
 ---
 
+### Class: User
+ 
+**User Story:** US 03.07.01, US 03.11.01
+ 
+| Responsibilities | Collaborators |
+|---|---|
+| Holds profile information | Image |
+| Knows which roles it has | Administrator |
+| Knows which role it is currently acting as and can switch role | CampsiteOwner |
+| Can be removed by the admin | |
+ 
+---
 
+### Class: CampsiteOwner
+ 
+**User Story:** US 03.07.01
+ 
+| Responsibilities | Collaborators |
+|---|---|
+| Holds the campsites that the owner registered | Campsite |
+| Can be removed by the admin for violating app policy | Administrator |
+| Removing the owner also removes their campsites and images | Image |
+ 
+---
+
+### Class: Notification
+ 
+**User Story:** US 03.08.01
+ 
+| Responsibilities | Collaborators |
+|---|---|
+| Holds notification information | Administrator |
+| Knows who sent it and which campsite it relates to | CampsiteOwner |
+| Can be listed, searched and filtered for the admin log | Campsite |
+ 
+---
+
+
+### Class: Message
+ 
+**User Story:** US 03.12.01
+ 
+| Responsibilities | Collaborators |
+|---|---|
+| Holds message information | Administrator |
+| Knows which reservation and campsite it concerns | CampsiteOwner |
+| Grouped into a conversation between an owner and an entrant, which the admin can read but not edit | User |
+
+---
