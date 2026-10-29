@@ -26,7 +26,7 @@ The team agreed on the following task assignments:
 | Team Members | Assigned Responsibilities |
 |---|---|
 | Seth & Aidan | Product Backlog, Admin UI, Admin CRC Cards, and additional support wherever needed |
-| Manroj & Faizan | Campsite Owner UI Mockups, Storyboards, and CRC Cards |
+| Manroj & Faizaan | Campsite Owner UI Mockups, Storyboards, and CRC Cards |
 | Michael & Moksh | Entrant/User UI Mockups, Storyboards, and CRC Cards |
 
 ### Action Items
@@ -37,3 +37,38 @@ The team agreed on the following task assignments:
 
 ---
 
+## Meeting 2 - October 22, 2026
+
+**Date:** October 22, 2026  
+**Attendees:** All team members
+
+---
+
+### Agenda
+
+- Discuss how to approach Project Part 3.
+- Determine the best way to divide implementation responsibilities.
+
+### Discussion
+
+- Discussed the requirements for Project Part 3 and possible ways to split the workload.
+- Considered which responsibilities each pair should take on.
+- Agreed to divide the work across database and admin functionality, entrant/user functionality, and campsite owner functionality.
+
+### Decisions Made
+
+The team agreed on the following task assignments:
+
+| Team Members | Assigned Responsibilities |
+|---|---|
+| Manroj & Faizaan | Database and admin functionality, plus additional support wherever needed |
+| Aidan & Moksh | Entrant/User functionality |
+| Seth & Michael | Campsite Owner functionality |
+
+### Action Items
+
+- Each pair will begin implementing their assigned functionality.
+- Team members will coordinate database requirements and integration between their sections.
+- Manroj and Faizaan will provide additional support as needed.
+
+---
