@@ -3,8 +3,8 @@
 
 # Planning Meeting
 - User Stories Planned and Assigned
-- Aidan: 
-- Moksh:
+- Aidan: Assigned to Campsite Entrant User Stories 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.02.01, 01.02.02, and 01.12.01
+- Moksh: Assigned to Campsite Entrant User Stories 01.09.01, 01.07.03, 01.03.01, 01.04.01, 01.04.03, and 01.05.01
 - Seth: Assigned to the First 6 out of 12 required Campsite Owner User Stories
 - Michael: Assigned to the Last 6 out of 12 required Campsite Owner User Stories
 - Monroj: Working on the DB (Firebase)
@@ -40,8 +40,8 @@
 # Planning Meeting
 
 - User Stories Planned and Assigned
-- Aidan: 
-- Moksh:
+- Aidan: Assigned to Campsite Entrant User Stories 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.02.01, 01.02.02, and 01.12.01
+- Moksh: Assigned to Campsite Entrant User Stories 01.09.01, 01.07.03, 01.03.01, 01.04.01, 01.04.03, and 01.05.01
 - Seth: Work on the First 6 out of 12 required Campsite Owner User Stories
 - Michael: Work on Last 6 out of 12 required Campsite Owner User Stories
 - Monroj: Working on the DB (Firebase)
