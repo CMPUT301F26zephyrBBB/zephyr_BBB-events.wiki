@@ -72,3 +72,41 @@ The team agreed on the following task assignments:
 - Manroj and Faizaan will provide additional support as needed.
 
 ---
+
+## Meeting 3 - October 29, 2026
+
+**Date:** October 29, 2026  
+**Attendees:** Seth, Moksh, Aidan, Faizaan
+
+---
+
+### Agenda
+
+- Discuss progress on respective parts
+
+### Discussion
+
+- We discussed how far along and how much we all had done
+- Both Monroj and Michael were sick
+
+---
+
+## Meeting 4 - November 5, 2026
+
+**Date:** November 5, 2026  
+**Attendees:** Seth, Moksh, Aidan, Faizaan, Monroj
+
+---
+
+### Agenda
+
+- Discuss progress on respective parts
+
+### Discussion
+
+- Had most of our parts done, mostly just touching up things, and making sure things aligned with the TA feedback
+- Michael were sick
+
+---
+
+
