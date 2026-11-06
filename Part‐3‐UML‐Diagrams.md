@@ -24,7 +24,7 @@ This page contains the UML class diagrams for the Campsite Reservation System. T
 
 ### UML Class Diagram
 
-<img width="100%" alt="Owner" src="https://github.com/user-attachments/assets/9199ad7f-56cd-42a0-be95-8e6e29997fff" />
+<img width="100%" alt="UML_Owner drawio" src="https://github.com/user-attachments/assets/e482fbcb-0fb6-46cd-9f42-0d16ec773742" />
 
 ---
 
