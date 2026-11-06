@@ -30,16 +30,17 @@ This page contains the UML class diagrams for the Campsite Reservation System. T
 
 ## 3. Administrator UML Class Diagram
 
-**Assigned Members:** Manroj and Faizan
+**Assigned Members:** Manroj and Faizaan
 
 ### UML Class Diagram
 
+<img width="100%" alt="Admin_UML_FRUDA drawio" src="https://github.com/user-attachments/assets/c050c259-6dc6-43c4-bc72-270cc9fdcad2" />
 
 ---
 
 ## 4. Database UML Class Diagram
 
-**Assigned Members:** Manroj and Faizan
+**Assigned Members:** Manroj and Faizaan
 
 ### UML Class Diagram
 
