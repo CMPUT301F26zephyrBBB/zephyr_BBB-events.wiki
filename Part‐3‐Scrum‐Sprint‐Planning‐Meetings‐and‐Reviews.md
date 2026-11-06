@@ -1,8 +1,8 @@
-#Sprint 1: October 26 - 30
+# Sprint 1: October 26 - 30
 
 --
 
-#Planning Meeting
+# Planning Meeting
 User Stories Planned and Assigned
 Aidan: 
 Moksh:
@@ -13,15 +13,15 @@ Faizaan: Working on Admin
 
 --
 
-#Sprint Retrospective
+# Sprint Retrospective
 --
-##What went well?
+## What went well?
 Dividing up the work more then previous, figuring how to split it between members
 ##What could be improved?
 How we use issues
 #Sprint Review
 --
-##Work completed
+## Work completed
 Draft UML was created, to be continuously developed.
 ##Work not completed
 DB was started along with admin classes
@@ -29,11 +29,11 @@ Some of the team members could not start their stuff till the weekend due to mid
 
 --
 
-#Sprint 2: October 2 - 6
+# Sprint 2: October 2 - 6
 
 --
 
-#Planning Meeting
+# Planning Meeting
 User Stories Planned and Assigned
 Aidan: 
 Moksh:
@@ -44,18 +44,18 @@ Faizaan: Working on Admin
 
 --
 
-#Sprint Retrospective
+# Sprint Retrospective
 --
-##What went well?
+## What went well?
 Communication and push and pull requests
 ##What could be improved?
 Lots of our classes were still being worked on so it slowed the UML process and Storyboard down
 
-#Sprint Review
+# Sprint Review
 --
-##Work completed
+## Work completed
 DB, and admin User Stories for the most part where completed, along with half of the Owner Stories
-##Work not completed
+## Work not completed
 Most of user and half of Owner Stories due to members having midterms last week
 
 --
