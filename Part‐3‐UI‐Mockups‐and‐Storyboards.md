@@ -14,7 +14,7 @@ Most of it is unchanged from the Part 2.
 
 ### UI Mockups
 
-<img width="5000" height="1500" alt="Entrant Screens" src="https://github.com/user-attachments/assets/bff47440-1d64-4101-a120-5a8c5465d41e" />
+<img width="2608" height="4099" alt="Entrant Screens" src="https://github.com/user-attachments/assets/1aec3056-09fb-4335-8b87-02631a6db81c" />
 
 ### Storyboard Sequences
 
