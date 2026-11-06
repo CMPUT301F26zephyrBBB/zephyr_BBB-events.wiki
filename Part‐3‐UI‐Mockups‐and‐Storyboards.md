@@ -14,11 +14,12 @@ Most of it is unchanged from the Part 2.
 
 ### UI Mockups
 
-<img width="2608" height="4099" alt="Entrant Screens" src="https://github.com/user-attachments/assets/1aec3056-09fb-4335-8b87-02631a6db81c" />
+<img width="1200" alt="Entrant Screens" src="https://github.com/user-attachments/assets/1aec3056-09fb-4335-8b87-02631a6db81c" />
 
 ### Storyboard Sequences
 
-<img width="5000" height="6500" alt="Entrant Storyboard" src="https://github.com/user-attachments/assets/651315e2-c8d1-4887-9f9d-53ddf18fe23b" />
+<img width="1200" alt="Entrant Storyboard" src="https://github.com/user-attachments/assets/0301b79d-5578-4907-a981-018967ba37f2" />
+
 
 ---
 
@@ -28,12 +29,13 @@ Most of it is unchanged from the Part 2.
 
 ### UI Mockups
 
-<img width="1200" alt="Campsite Owner UI Mockups" src="https://github.com/user-attachments/assets/248b4d55-c543-443e-9782-4b1cd803e3e4" />
+<img width="1200" alt="Frame 1" src="https://github.com/user-attachments/assets/2e0b36e0-09a7-4405-a58c-7e106c5b048a" />
 
 ### Storyboard Sequences
 
 
-<img width="1200" alt="Campsite Owner Storyboards" src="https://github.com/user-attachments/assets/4509d9ea-b4f6-4e11-8723-c0f2c8c10795" />
+<img width="1200" alt="Frame 1" src="https://github.com/user-attachments/assets/223a04e1-1d40-4224-8768-f7c357e9c024" />
+
 
 ---
 
@@ -45,11 +47,11 @@ Most of it is unchanged from the Part 2.
 
 ### UI Mockups
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/1f7744f8-df28-4783-8e6c-dafd4dae7717" />
+<img width="1200" alt="Frame 1" src="https://github.com/user-attachments/assets/ad0d79fe-7e1a-44c4-b4d3-83b132c03836" />
 
 ### Storyboard Sequences
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/a9bb5da9-7712-4a22-a37f-4438598116de" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/fd2d9e2d-2040-4c39-8049-cd26e465751c" />
 
 
 ---
