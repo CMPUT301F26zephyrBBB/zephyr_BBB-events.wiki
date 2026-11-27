@@ -52,6 +52,6 @@ Meeting records, discussions, decisions, and assigned tasks.
 |---|---|
 | Part 1 - Team Setup | Completed |
 | Part 2 - Preparation | Completed |
-| Part 3 | Not Started |
-| Part 4 | Not Started |
+| Part 3 | Completed |
+| Part 4 | In progress |
 
