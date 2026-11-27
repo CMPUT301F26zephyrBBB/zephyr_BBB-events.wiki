@@ -1,71 +1,77 @@
-# Sprint 1: October 26 - 30
+# Sprint 1: October 26–30
 
+## Planning Meeting
 
-# Planning Meeting
-- User Stories Planned and Assigned
-- Aidan: Assigned to Campsite Entrant User Stories 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.02.01, 01.02.02, and 01.12.01
-- Moksh: Assigned to Campsite Entrant User Stories 01.09.01, 01.07.03, 01.03.01, 01.04.01, 01.04.03, and 01.05.01
-- Seth: Assigned to the First 6 out of 12 required Campsite Owner User Stories
-- Michael: Assigned to the Last 6 out of 12 required Campsite Owner User Stories
-- Monroj: Working on the DB (Firebase)
-- Faizaan: Working on Admin
+User stories were reviewed and assigned based on each team member's responsibilities.
 
+- **Aidan:** Campsite Entrant User Stories 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.02.01, 01.02.02, and 01.12.01.
+- **Moksh:** Campsite Entrant User Stories 01.09.01, 01.07.03, 01.03.01, 01.04.01, 01.04.03, and 01.05.01.
+- **Seth:** First six required Campsite Owner User Stories.
+- **Michael:** Remaining six required Campsite Owner User Stories.
+- **Manroj:** Firebase database design and implementation.
+- **Faizaan:** Admin functionality and user stories.
 
-# Sprint Retrospective
+## Sprint Retrospective
 
-## What went well?
+### What went well?
 
-- Dividing up the work more then previous, figuring how to split it between members
+- Work was distributed more effectively among team members compared to previous sprints.
+- Individual responsibilities and development priorities were clearly established.
 
-## What could be improved?
+### What could be improved?
 
-- How we use issues
+- Improve the use of GitHub Issues to track assigned tasks, development progress, and outstanding work.
 
-# Sprint Review
+## Sprint Review
 
-## Work completed
+### Work completed
 
-- Draft UML was created, to be continuously developed.
+- Created an initial UML class diagram to be continuously updated throughout development.
 
-## Work not completed
+### Work not completed
 
-- DB was started along with admin classes
-- Some of the team members could not start their stuff till the weekend due to midterms
+- Database implementation and admin classes were started but remained in development.
+- Some team members were unable to begin their assigned tasks until the weekend due to midterm examinations.
 
+---
 
+# Sprint 2: November 2–6
 
-# Sprint 2: October 2 - 6
+## Planning Meeting
 
+Team members continued working on their previously assigned responsibilities.
 
-# Planning Meeting
+- **Aidan:** Campsite Entrant User Stories 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.02.01, 01.02.02, and 01.12.01.
+- **Moksh:** Campsite Entrant User Stories 01.09.01, 01.07.03, 01.03.01, 01.04.01, 01.04.03, and 01.05.01.
+- **Seth:** Continued implementing the first six required Campsite Owner User Stories.
+- **Michael:** Continued implementing the remaining six required Campsite Owner User Stories.
+- **Manroj:** Continued Firebase database development and integration.
+- **Faizaan:** Continued implementing admin functionality and user stories.
 
-- User Stories Planned and Assigned
-- Aidan: Assigned to Campsite Entrant User Stories 01.01.01, 01.01.02, 01.01.03, 01.01.04, 01.01.05, 01.01.06, 01.02.01, 01.02.02, and 01.12.01
-- Moksh: Assigned to Campsite Entrant User Stories 01.09.01, 01.07.03, 01.03.01, 01.04.01, 01.04.03, and 01.05.01
-- Seth: Work on the First 6 out of 12 required Campsite Owner User Stories
-- Michael: Work on Last 6 out of 12 required Campsite Owner User Stories
-- Monroj: Working on the DB (Firebase)
-- Faizaan: Working on Admin
+## Sprint Retrospective
 
+### What went well?
 
-# Sprint Retrospective
+- Communication between team members improved.
+- GitHub pushes and pull requests were used effectively to integrate individual contributions.
+- Significant progress was made on database, admin, and owner functionality.
 
-## What went well?
+### What could be improved?
 
-- Communication and push and pull requests
+- Several classes remained under development, slowing progress on the UML diagrams and storyboard.
+- Improve coordination between implementation and documentation to reduce delays.
 
-## What could be improved?
+## Sprint Review
 
-- Lots of our classes were still being worked on so it slowed the UML process and Storyboard down
+### Work completed
 
-# Sprint Review
+- Completed most of the required database functionality.
+- Completed the majority of the admin user stories.
+- Completed approximately half of the required Campsite Owner User Stories.
 
-## Work completed
+### Work not completed
 
-- DB, and admin User Stories for the most part where completed, along with half of the Owner Stories
-
-## Work not completed
-
-- Most of user and half of Owner Stories due to members having midterms last week
-
---
+- Several Campsite Entrant User Stories remained incomplete.
+- Approximately half of the Campsite Owner User Stories remained in development.
+- Progress on some assigned tasks was delayed due to midterm examinations during the previous week.
+- UML diagrams and the storyboard required further updates to reflect the ongoing implementation.
