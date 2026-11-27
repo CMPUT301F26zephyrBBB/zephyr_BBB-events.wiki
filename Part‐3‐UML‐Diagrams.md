@@ -1,9 +1,9 @@
 
-# Project Part 3 - UML Class Diagrams
+# Project Part 4 - UML Class Diagrams
 
 ## Overview
 
-This page contains the UML class diagrams for the Campsite Reservation System. The diagrams illustrate the classes, attributes, methods, and relationships within the application.
+This page contains the UML class diagrams for the Campsite Reservation System. The diagrams illustrate the classes, attributes, methods, and relationships within the application. Most of the stuff is unchanged from part 3.
 
 ---
 
