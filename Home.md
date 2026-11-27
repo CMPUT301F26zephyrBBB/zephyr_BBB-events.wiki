@@ -43,6 +43,21 @@ Meeting records, discussions, decisions, and assigned tasks.
 - [UI Mockups and Storyboards](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%902%E2%80%90UI%E2%80%90Mockups%E2%80%90and%E2%80%90Storyboards)
 - [CRC Cards](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%902%E2%80%90CRC%E2%80%90Cards)
 
+### Part 3 - Prototype Development
+
+- [Scrum Sprint Planning Meetings and Reviews](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%903%E2%80%90Scrum%E2%80%90Sprint%E2%80%90Planning%E2%80%90Meetings%E2%80%90and%E2%80%90Reviews)
+- [UI Mockups and Storyboards](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%903%E2%80%90UI%E2%80%90Mockups%E2%80%90and%E2%80%90Storyboards)
+- [UML Diagrams](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%903%E2%80%90UML%E2%80%90Diagrams)
+
+### Part 4 - Final Prototype
+
+- [Scrum Sprint Planning Meetings and Reviews](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%904%E2%80%90Scrum%E2%80%90Meetings)
+
+### Source Code and Documentation
+
+- [Source Code Repository](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events)
+- [Database Documentation](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/blob/main/Zephyr_BBB/app/src/main/java/com/example/zephyr_bbb/database/Database.md)
+- [GitHub Issues](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/issues)
 
 ---
 
