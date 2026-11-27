@@ -1,3 +1,4 @@
+
 # Project Part 4 - UML Class Diagrams
 
 ## Overview
@@ -46,5 +47,5 @@ This page contains the UML class diagrams for the Campsite Reservation System. T
 
 ### UML Class Diagram
 
-<img width="100%" alt="DB UML for Project Part 3" src="https://github.com/user-attachments/assets/64474b97-d2e7-4f29-a2af-c9e2ecb698df" />
+<img width="100%" alt="UML for Project Part 4 drawio" src="https://github.com/user-attachments/assets/22badfb7-d2d2-439f-aeca-b97dfc906c05" />
 
