@@ -202,6 +202,7 @@ The team agreed to continue with the existing division of responsibilities:
 - Review progress on Project Part 4.
 - Discuss remaining user stories and outstanding issues.
 - Plan the remaining work before the final submission.
+- pick date to have final submission ready
 
 ### Discussion
 
