@@ -52,7 +52,8 @@ Meeting records, discussions, decisions, and assigned tasks.
 ### Part 4 - Final Prototype
 
 - [Scrum Sprint Planning Meetings and Reviews](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%904%E2%80%90Scrum%E2%80%90Meetings)
-
+- [UI Mockups and Storyboards](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%904%E2%80%90UI%E2%80%90Mockups%E2%80%90and%E2%80%90Storyboards)
+- [UML Diagrams](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events/wiki/Part%E2%80%904%E2%80%90UML%E2%80%90Diagrams)
 ### Source Code and Documentation
 
 - [Source Code Repository](https://github.com/CMPUT301F26zephyrBBB/zephyr_BBB-events)
