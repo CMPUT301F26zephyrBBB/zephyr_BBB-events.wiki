@@ -47,6 +47,10 @@ This page contains the UI mockups and storyboard sequences for the Campsite Rese
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/1f7744f8-df28-4783-8e6c-dafd4dae7717" />
 
+<img width="4032" height="3024" alt="UImockups(1)" src="https://github.com/user-attachments/assets/f66264af-95af-42a3-ad49-0177e7fb36d2" />
+
+
+
 ### Storyboard Sequences
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/a9bb5da9-7712-4a22-a37f-4438598116de" />
